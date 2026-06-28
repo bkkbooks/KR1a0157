@@ -1,0 +1,64 @@
+canonical_identifier: bkk:krp/KR1a0157/v1
+canonical_location: https://kanripo.org/bkk/KR1a0157/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 易例
+  date: '2015-08-24 22:00:50.456073'
+  source:
+    repository: kanripo
+    path: KR1a0157
+  base_edition: WYG
+  edition:
+    short: bkk
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+editions:
+- short: WYG
+  label: 【四庫全書・文淵閣】
+assets:
+  parts:
+  - {seq: 0, filename: KR1a0157_000.yaml, hash: 'sha256:a91846b722d710091555a932d7ccdf36ed9db3a59b6140d0100855f12b2ab562'}
+  - {seq: 1, filename: KR1a0157_001.yaml, hash: 'sha256:2587511db4079490e2bed3c92ec18ba9f0022884740e871247c92506c6826d4c'}
+  - {seq: 2, filename: KR1a0157_002.yaml, hash: 'sha256:5f6a0d8de431d18abc6085cec1f6049147a21339fde534351b2dbd5e3168eae7'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR1a0157_000.markers.yaml, hash: 'sha256:a9f8d5bf7e5f94d84cc83416af633dece44a0147e5949bc272677de7a73862d1'}
+  - {seq: 1, role: markers, filename: assets/KR1a0157_001.markers.yaml, hash: 'sha256:cfc8c5a44f14930646d7ad49727f02deec7cea6fade65f0f9e9f40a540c7071b'}
+  - {seq: 2, role: markers, filename: assets/KR1a0157_002.markers.yaml, hash: 'sha256:5b659f8a23d0ecf858fb652685d64bb3f4c8987285f9be580e9626c1f8ab7b3c'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR1a0157_WYG_000-1a
+    span:
+    - body
+    - 0
+    - 607
+  label: 提要
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR1a0157_WYG_001-1a
+    span:
+    - body
+    - 0
+    - 11922
+  label: 卷上
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR1a0157_WYG_002-1a
+    span:
+    - body
+    - 0
+    - 15047
+  label: 卷下
+  type: section
+  level: 1
+hash: sha256:bc6c4a65a778bc6558727d97eeab00f638a36f8de889a9a8bd6e1a0914ab4e3e
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
